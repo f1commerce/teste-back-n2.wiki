@@ -1,4 +1,7 @@
 ### Response do endpoint [GET] /produtos
+Ex: [dominio_exemplo]/produtos/{id?}
+
+_A consulta do produto pode ser por ID do produto retornando um produto, ou sem ID retornando mais produtos._
 
 ```json
 {
